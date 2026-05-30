@@ -1,0 +1,10 @@
+export enum MatchDecision {
+
+  AUTO_MATCH = "AUTO_MATCH",
+
+  PARTIAL_MATCH = "PARTIAL_MATCH",
+
+  NO_MATCH = "NO_MATCH",
+
+  AUTO_CREATED_CASE = "AUTO_CREATED_CASE"
+}
